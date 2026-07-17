@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #2b0a2e;
+  color: white;
+  padding-bottom: 90px; /* spazio per non far coprire i contenuti dal player fisso */
+}
+
+.app-layout {
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+  min-height: 100vh;
+  background: #1a0517;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+}
+
+.sidebar input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  background: #4a1550;
+  color: white;
+}
+
+.home {
+  flex: 1;
+  padding: 20px;
+}
+
+.home h2 {
+  color: #ff4fd8;
+}
+
+.track-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.track-card {
+  width: 160px;
+  cursor: pointer;
+}
+
+.track-card img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.track-card span {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.player {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 70px;
+  background: linear-gradient(90deg, #ff4fd8, #d61f8e);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 20px;
+  border-top: 1px solid #ff9de8;
+}
+
+.liked {
+  color: #ff1493;
+}
+.player img {
+  width: 50px;
+  height: 50px;
+  border-radius: 4px;
+}
+
+.player-info {
+  display: flex;
+  flex-direction: column;
+  margin-right: auto;
+}
+
+.player-controls {
+  display: flex;
+  gap: 12px;
+}
+
+.player-controls button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}.playlists-section {
+  margin-top: 30px;
+}
+
+.new-playlist-btn {
+  background: #ff4fd8;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.playlists-section ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.playlists-section li {
+  padding: 4px 0;
+  color: #ccc;
+}
+
+.add-btn {
+  cursor: pointer;
+  font-size: 18px;
+  margin-left: 8px;
+}
